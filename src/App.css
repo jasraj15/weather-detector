@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #2a5298;
+  min-height: 100vh;
+  color: white;
+}
+
+.container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px;
+  font-size: 16px;
+  width: 200px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+button {
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  background-color: white;
+  color: #2a5298;
+}
+
+.toggle {
+  display: flex;
+  justify-content: center;   /* THIS centers switch button */
+  margin-top: 10px;
+}
+
+.card {
+  margin: 20px auto;
+  padding: 20px;
+  width: 260px;
+  border-radius: 8px;
+  background: white;
+  color: #2a5298;
+}
+
+.loading { color: #ffd60a; }
+.error { color: #ff4d4d; }
